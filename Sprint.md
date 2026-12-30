@@ -31,16 +31,16 @@
 | US3 | Build listing page | 3 | Bereket Temesgen |
 | US3 | Test listing | 1 | Birhanu Mengestu |
 | US4 | Design cart page | 2 | Abubeker Musbah |
-| US4 | Implement add to cart | 3 | Abel Ansa |
-| US4 | Test cart | 1 | Abdurezak Anwar |
-| US5 | Build checkout page | 3 | Adoniyas Alemayehu |
-| US5 | Save orders to database | 3 | Abdisa Mebratu |
-| US5 | Test ordering | 2 | Abdulfetta Fedlu |
-| US6 | Add search box | 1 | Abel Ansa |
-| US6 | Implement search query | 2 | Abdurezak Anwar |
-| US6 | Test search | 1 | Adoniyas Alemayehu |
-| US7 | Build confirmation page | 2 | Abdisa Mebratu |
-| US7 | Test confirmation | 1 | Abdulfetta Fedlu |
+| US4 | Implement add to cart | 3 | Alexander Tesfaye |
+| US4 | Test cart | 1 | Abraham Besufikad |
+| US5 | Build checkout page | 3 | Bereket Temesgen |
+| US5 | Save orders to database | 3 | Birhanu Mengistu |
+| US5 | Test ordering | 2 | Abubeker Musbah |
+| US6 | Add search box | 1 | Alexander Tesfaye |
+| US6 | Implement search query | 2 | Abraham Besufikad |
+| US6 | Test search | 1 | Bereket Temesgen |
+| US7 | Build confirmation page | 2 | Birhanu Mengistu |
+| US7 | Test confirmation | 1 | Abubeker Musbah |
 
 Sprint scope (Must): 33 points. All stories: 40 points.
 
