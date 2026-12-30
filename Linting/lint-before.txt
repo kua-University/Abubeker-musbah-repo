@@ -1,0 +1,20 @@
+npm notice run lint-lab@1.0.0 npx
+npm notice run 'eslint' yourfile.js sayhello.js
+
+/root/lint-lab/sayhello.js
+  1:24  error  Missing space before opening brace            @stylistic/space-before-blocks
+  2:1   error  Expected indentation of 2 spaces but found 0  @stylistic/indent
+  2:20  error  Operator '+' must be spaced                   @stylistic/space-infix-ops
+  2:27  error  Missing semicolon                             @stylistic/semi
+
+/root/lint-lab/yourfile.js
+  1:13  error  Unexpected space before function parentheses                                                                   @stylistic/space-before-function-paren
+  1:16  error  A space is required after ','                                                                                  @stylistic/comma-spacing
+  1:20  error  Statement inside of curly braces should be on next line                                                        @stylistic/brace-style
+  1:20  error  Requires a space after '{'                                                                                     @stylistic/block-spacing
+  1:29  error  Operator '+' must be spaced                                                                                    @stylistic/space-infix-ops
+  1:32  error  Closing curly brace should be on the same line as opening curly brace or on the line after the previous block  @stylistic/brace-style
+  1:32  error  Requires a space before '}'                                                                                    @stylistic/block-spacing
+
+✖ 11 problems (11 errors, 0 warnings)
+  11 errors and 0 warnings potentially fixable with the `--fix` option.
