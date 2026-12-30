@@ -1,4 +1,4 @@
-##Software Engineering Laboratory Report
+#Software Engineering Laboratory Report
 
 **Title**: Summary of Challenges Encountered During Laboratory Exercises
 
@@ -10,7 +10,7 @@
 
 The laboratory exercises provided hands-on practice with distributed version control, Software Development Life Cycle (SDLC) planning, UML modeling, code linting, and Agile sprint workflows. Across the sessions, the work covered initializing and synchronizing Git repositories, collaborating through branches and pull requests, designing system diagrams, refactoring JavaScript with ESLint, and structuring backlog items for mock sprints.
 
-**ChallengesEncountered**
+**Challenges Encountered**
 
 During the completion of the laboratory exercises, several challenges arose:
 
