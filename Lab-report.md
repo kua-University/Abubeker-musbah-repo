@@ -1,4 +1,4 @@
-#Software Engineering Laboratory Report
+**Software Engineering Laboratory Report**
 
 **Title**: Summary of Challenges Encountered During Laboratory Exercises
 
