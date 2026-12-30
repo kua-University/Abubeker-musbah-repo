@@ -1,6 +1,7 @@
 # Sprint 1: E-commerce Website
 
 **Team:** Alexander Tesfaye, Abubeker Musbah, Bereket Temesgen, Abreham Besufkad, Birhanu Mengistu
+
 **Board:** Trello sprint board
 
 ## User stories (MoSCoW)
@@ -19,17 +20,17 @@
 
 | Story | Task | Points | Assigned to |
 |---|---|---|---|
-| US1 | Design signup form | 2 | Abdulfetta Fedlu |
-| US1 | Validate input on server | 2 | Abel Ansa |
-| US1 | Save users to database | 3 | Abdurezak Anwar |
-| US1 | Test signup | 1 | Adoniyas Alemayehu |
-| US2 | Design login form | 1 | Abdisa Mebratu |
-| US2 | Implement authentication | 3 | Abdulfetta Fedlu |
-| US2 | Test login | 1 | Abel Ansa |
-| US3 | Create product table | 2 | Abdurezak Anwar |
-| US3 | Build listing page | 3 | Adoniyas Alemayehu |
-| US3 | Test listing | 1 | Abdisa Mebratu |
-| US4 | Design cart page | 2 | Abdulfetta Fedlu |
+| US1 | Design signup form | 2 | Abubeker musbah |
+| US1 | Validate input on server | 2 | Alexander Tesfaye |
+| US1 | Save users to database | 3 | Abraham Besufikad |
+| US1 | Test signup | 1 | Bereket Temesgen  |
+| US2 | Design login form | 1 | Birhanu Mengistu |
+| US2 | Implement authentication | 3 | Abubeker Musbah |
+| US2 | Test login | 1 | Alexander Tesfaye |
+| US3 | Create product table | 2 | Abraham Besufikad |
+| US3 | Build listing page | 3 | Bereket Temesgen |
+| US3 | Test listing | 1 | Birhanu Mengestu |
+| US4 | Design cart page | 2 | Abubeker Musbah |
 | US4 | Implement add to cart | 3 | Abel Ansa |
 | US4 | Test cart | 1 | Abdurezak Anwar |
 | US5 | Build checkout page | 3 | Adoniyas Alemayehu |
